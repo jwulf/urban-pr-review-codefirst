@@ -38,7 +38,7 @@
     "compile": "deno task compile"
   },
   "dependencies": {
-    "@nanobpm/urban": "^0.101.1"
+    "@nanobpm/urban": "^0.101.2"
   },
   "devDependencies": {
     "@semantic-release/changelog": "^6.0.3",
