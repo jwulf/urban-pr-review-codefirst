@@ -1,7 +1,6 @@
 {
   "version": "5",
   "specifiers": {
-    "npm:@nanobpm/urban@~0.101.1": "0.101.1",
     "npm:@semantic-release/changelog@^6.0.3": "6.0.3_semantic-release@24.2.9_typescript@5.9.3",
     "npm:@semantic-release/git@^10.0.1": "10.0.1_semantic-release@24.2.9_typescript@5.9.3",
     "npm:@semantic-release/npm@^13.1.5": "13.1.5_semantic-release@24.2.9",
@@ -88,8 +87,8 @@
         "ws"
       ]
     },
-    "@nanobpm/engine-wasm@0.14.0": {
-      "integrity": "sha512-CnFCZbRcSZl56TFFO2Y2ReCFEl8gY/gGqUL9OaWNOtSZkA39zm5ewzsT08B9JDN4lGtBMnfHVXgNVhIAHL7nnw=="
+    "@nanobpm/engine-wasm@0.19.0": {
+      "integrity": "sha512-hd8cQU0Eq+c/BW/y0FJTBl+dDGK165P1NdHhY9W3sHnMHLZAqCAoFtQMP9vpQLVRgZ+eT6OsGutDPogZQUpXkA=="
     },
     "@nanobpm/nano-app-schema@0.11.0_moddle@8.2.1": {
       "integrity": "sha512-uVK6skkJOpzmGbzt33QVddst/xHKId+v4k3lE/BfHq9URgUkiR2qrkcO0zKJF6sSA+YESpHx2uAnoxGFfJ0yDA==",
@@ -106,8 +105,8 @@
         "ws"
       ]
     },
-    "@nanobpm/urban@0.101.1": {
-      "integrity": "sha512-H1D05FZrai3WPyGbbXpugwNzP5wiGi13+GJ0+amZO2zun/xa3bnh6iGGGIXPEVF3NWw73CeBAyQlh8rTZaegnQ==",
+    "@nanobpm/urban@0.101.2_moddle@8.2.1_zod@4.6.7": {
+      "integrity": "sha512-6kex1G9czF5bG+7f8Ub+FPrsb8RILs/BB5XLDTn2+jage6fKxttg5JMIkTfcPwoJ7oOiVEIgnqpSkK6stjvppQ==",
       "dependencies": [
         "@modelcontextprotocol/sdk",
         "@nanobpm/agentic",
@@ -2235,11 +2234,11 @@
   },
   "workspace": {
     "dependencies": [
-      "npm:@nanobpm/urban@~0.101.1"
+      "npm:@nanobpm/urban@0.102"
     ],
     "packageJson": {
       "dependencies": [
-        "npm:@nanobpm/urban@~0.101.1",
+        "npm:@nanobpm/urban@0.102",
         "npm:@semantic-release/changelog@^6.0.3",
         "npm:@semantic-release/git@^10.0.1",
         "npm:@semantic-release/npm@^13.1.5",
