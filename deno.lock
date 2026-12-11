@@ -2234,11 +2234,11 @@
   },
   "workspace": {
     "dependencies": [
-      "npm:@nanobpm/urban@~0.101.2"
+      "npm:@nanobpm/urban@0.102"
     ],
     "packageJson": {
       "dependencies": [
-        "npm:@nanobpm/urban@~0.101.2",
+        "npm:@nanobpm/urban@0.102",
         "npm:@semantic-release/changelog@^6.0.3",
         "npm:@semantic-release/git@^10.0.1",
         "npm:@semantic-release/npm@^13.1.5",
